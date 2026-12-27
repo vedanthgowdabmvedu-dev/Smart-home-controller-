@@ -1,0 +1,6 @@
+{
+  "name": "Smart Home Controller AI",
+  "description": "Your Home. Your Intelligence. Your Control. Futuristic smart home controller with room management, live device telemetry, automations, energy analytics, and Gemini-powered AI tool calling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
